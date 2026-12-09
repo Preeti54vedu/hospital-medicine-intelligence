@@ -1,0 +1,10 @@
+Hospital,Medicine,Stock,Daily_Usage,Expiry_Days
+Hospital A,Paracetamol,100,10,120
+Hospital A,Amoxicillin,20,5,90
+Hospital A,Cetirizine,50,5,180
+Hospital B,Paracetamol,200,5,150
+Hospital B,Amoxicillin,100,2,200
+Hospital B,Cetirizine,10,4,60
+Hospital C,Paracetamol,30,8,100
+Hospital C,Amoxicillin,80,4,120
+Hospital C,Cetirizine,100,5,200
