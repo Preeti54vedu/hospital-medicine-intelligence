@@ -276,6 +276,7 @@ data["Risk_Reason"] = data.apply(
 
 forecast_available = False
 
+
 forecast_df = pd.DataFrame(
     columns=[
         "Date",
@@ -285,12 +286,12 @@ forecast_df = pd.DataFrame(
     ]
 )
 
-try:
-    from pathlib import Path
+from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
 
-bundle = joblib.load(BASE_DIR / "medicine_demand_model.pkl")
+try:
+    bundle = joblib.load(BASE_DIR / "medicine_demand_model.pkl")
 
     model = bundle["model"]
     last_date = pd.Timestamp(bundle["last_date"])
