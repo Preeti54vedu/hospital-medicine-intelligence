@@ -286,7 +286,11 @@ forecast_df = pd.DataFrame(
 )
 
 try:
-    bundle = joblib.load("medicine_demand_model.pkl")
+    from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+
+bundle = joblib.load(BASE_DIR / "medicine_demand_model.pkl")
 
     model = bundle["model"]
     last_date = pd.Timestamp(bundle["last_date"])
