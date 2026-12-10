@@ -288,7 +288,7 @@ forecast_df = pd.DataFrame(
 try:
 
    bundle = joblib.load(
-    "app.py/medicine_demand_model.pkl"
+    "medicine_demand_model.pkl"
 )
 
     model = bundle["model"]
