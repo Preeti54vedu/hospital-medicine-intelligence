@@ -198,7 +198,11 @@ and medicine risk management.
 # 5. LOAD INVENTORY DATA
 # ==========================================
 
-inventory_all = pd.read_csv("inventory.csv")
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+
+inventory_all = pd.read_csv(BASE_DIR / "inventory.csv")
 
 # Keep a separate copy for hospital filtering
 data = inventory_all.copy()
