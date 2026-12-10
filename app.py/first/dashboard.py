@@ -286,10 +286,7 @@ forecast_df = pd.DataFrame(
 )
 
 try:
-
-   bundle = joblib.load(
-    "medicine_demand_model.pkl"
-)
+    bundle = joblib.load("medicine_demand_model.pkl")
 
     model = bundle["model"]
     last_date = pd.Timestamp(bundle["last_date"])
@@ -299,7 +296,6 @@ try:
         start=last_date + pd.Timedelta(days=1),
         periods=7
     )
-
     forecast_records = []
 
     for (hospital, medicine), history in histories.items():
