@@ -287,9 +287,9 @@ forecast_df = pd.DataFrame(
 
 try:
 
-    bundle = joblib.load(
-        "medicine_demand_model.pkl"
-    )
+   bundle = joblib.load(
+    "app.py/medicine_demand_model.pkl"
+)
 
     model = bundle["model"]
     last_date = pd.Timestamp(bundle["last_date"])
